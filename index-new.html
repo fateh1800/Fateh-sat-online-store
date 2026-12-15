@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101018">
+<title>FATEH SAT | المتجر الإلكتروني</title>
+<style>
+:root{--bg:#0c0c12;--panel:#171721;--gold:#e8bd57;--muted:#b9b7c4;--line:#2d2b39}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#171522,#09090e 55%);color:#fff;font-family:Arial,Tahoma,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:16px}
+header{position:sticky;top:0;z-index:5;background:#101018ed;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-size:24px;font-weight:900;color:var(--gold);letter-spacing:1px}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:#ddd}.links a:hover{color:var(--gold)}
+.hero{padding:55px 20px 35px;text-align:center;background:radial-gradient(ellipse at top,#4a361d55,transparent 65%)}
+.logo{width:76px;height:76px;border:2px solid var(--gold);border-radius:22px;margin:0 auto 12px;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:25px;box-shadow:0 0 35px #e8bd5725}
+h1{font-size:clamp(30px,6vw,48px);margin:6px 0;color:var(--gold)}.lead{color:var(--muted);max-width:650px;margin:8px auto 22px}
+.btn{display:inline-block;background:var(--gold);color:#18130a;padding:10px 18px;border-radius:12px;font-weight:800;border:0;cursor:pointer}
+.btn.secondary{background:#292634;color:#fff;border:1px solid #494456}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:22px 0}
+.feature,.card,.payment,.review{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:16px}
+.feature b{color:var(--gold)}section{padding:22px 0;scroll-margin-top:90px}
+h2{color:var(--gold);font-size:25px;margin:0 0 5px}.sub{color:var(--muted);margin:0 0 18px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.tools input{flex:1;min-width:210px}
+input,select,textarea{background:#0f0f17;color:white;border:1px solid #393747;border-radius:11px;padding:12px;font:inherit;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:13px}
+.card{display:flex;flex-direction:column;gap:9px}.card h3{font-size:17px;margin:0;color:#fff}.price{color:#e9d7a8;font-size:14px;white-space:normal}.card .btn{margin-top:auto;text-align:center}
+.tag{font-size:11px;color:var(--gold);border:1px solid #6c552a;border-radius:30px;padding:2px 9px;width:max-content}
+.paygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.number{font-size:20px;color:var(--gold);direction:ltr;text-align:right;overflow-wrap:anywhere}
+footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:var(--muted);margin-top:35px}
+.float{position:fixed;bottom:18px;left:18px;background:#20bd65;color:#fff;border-radius:50px;padding:13px 17px;font-weight:bold;box-shadow:0 8px 30px #0008;z-index:8}
+small{color:var(--muted)}.empty{color:var(--muted);padding:20px;text-align:center;grid-column:1/-1}
+
+.logo-section{margin:28px 0;padding:22px;background:linear-gradient(145deg,#171721,#11111a);border:1px solid var(--line);border-radius:20px}
+.logo-section h2{text-align:center}.logo-section .sub{text-align:center}
+.logo-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}
+.logo-tile{min-height:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:13px 9px;border:1px solid #383545;border-radius:16px;background:radial-gradient(circle at top,#ffffff12,transparent 70%),#101019;text-align:center;transition:transform .18s,border-color .18s}
+.logo-tile:hover{transform:translateY(-3px);border-color:var(--gold)}
+.wordmark{min-height:48px;display:grid;place-items:center;font-weight:1000;font-size:20px;letter-spacing:.2px;direction:ltr;text-shadow:0 2px 12px #0009}
+.wordmark.neo{color:#53e6ff;font-style:italic}.wordmark.golden{color:#f3cb62;letter-spacing:1px}.wordmark.max{color:#f4d27d;text-shadow:0 0 14px #d49a2d88}.wordmark.strong{color:#ff6a56;font-weight:1000}.wordmark.dream{color:#a78bfa}.wordmark.king{color:#f7d66b}.wordmark.jupiter{color:#69d5ff}.wordmark.eagle{color:#e9edf5}.wordmark.vip{color:#d8a8ff}.wordmark.forever{color:#79e6b0}.wordmark.lynx{color:#c8d0dc}.wordmark.ibo{color:#8ed8ff}.wordmark.hot{color:#ff8b62}.wordmark.cap{color:#a8f0ce}.wordmark.hilo{color:#d3a8ff}
+.logo-caption{font-size:12px;color:var(--muted)}.logo-divider{margin:22px 0 15px;border:0;border-top:1px solid var(--line)}
+
+/* FATEH SAT visual refresh */
+:root{--gold:#b88cff;--line:#30254b;--panel:#171323}
+body{background:radial-gradient(ellipse at 50% -15%,#39205c 0%,transparent 48%),linear-gradient(160deg,#11101a,#080810 68%)}
+header{background:rgba(12,10,20,.94);border-bottom-color:#392b55}
+.brand{color:#d6b5ff;text-shadow:0 0 18px #9b5cff55}
+.links a{padding:7px 9px;border-radius:9px;transition:.2s}
+.links a:hover{background:#291d3d;color:#e3caff}
+.hero{padding:48px 20px 38px;background:radial-gradient(ellipse at top,#7a3bc955,transparent 68%);border:1px solid #39264f;border-radius:26px;margin-top:18px;overflow:hidden}
+.logo{width:92px;height:92px;border:2px solid #d4adff;border-radius:27px;background:linear-gradient(145deg,#4b2870,#171022);color:#fff;font-size:30px;letter-spacing:-2px;box-shadow:0 0 0 7px #a65bff12,0 0 42px #a65bff55;position:relative}
+.logo:after{content:'SAT';position:absolute;bottom:7px;font-size:9px;letter-spacing:3px;color:#e5d1ff}
+h1,h2{color:#d6b5ff}
+.btn{background:linear-gradient(110deg,#d7b4ff,#9e62e8);color:#170d24;box-shadow:0 7px 20px #8d4bd633}
+.btn.secondary{background:#251a35;border-color:#62438a;color:#f3e8ff;box-shadow:none}
+.feature,.card,.payment{background:linear-gradient(145deg,#1b1727,#12101b);border-color:#382b4d;box-shadow:0 9px 24px #0003}
+.card{transition:transform .18s,border-color .18s}.card:hover{transform:translateY(-4px);border-color:#a875e8}
+.card h3{font-size:18px}.price{color:#e5d4ff;line-height:1.9}
+.logo-section{background:linear-gradient(145deg,#1b1428,#100e18);border-color:#493260;box-shadow:0 12px 35px #0003}
+.logo-tile{min-height:125px;background:radial-gradient(circle at 50% 15%,#a45bff22,transparent 70%),linear-gradient(145deg,#21182f,#100e18);border-color:#453257}
+.logo-tile:hover{border-color:#c59aff;box-shadow:0 8px 24px #8e4ed533}
+.wordmark{font-size:22px;text-shadow:0 0 18px currentColor}
+.tag{color:#d9baff;border-color:#76549a;background:#281b38}
+.number{color:#dfc2ff}
+.float{background:linear-gradient(110deg,#20bd65,#159c52);box-shadow:0 8px 28px #0008}
+footer{border-color:#392b4b}
+@media(max-width:620px){.wrap{padding:12px}.hero{padding:36px 14px 28px}.links{gap:5px;font-size:12px}.links a{padding:6px}.grid{grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:9px}.logo-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">FATEH SAT</a><div class="links"><a href="#logos">الشعارات</a><a href="#bundles">الباقات</a><a href="#products">المنتجات</a><a href="#downloader">Downloader</a><a href="#payment">الدفع</a><a href="#contact">تواصل معنا</a></div></nav></div></header>
+<main class="wrap">
+<div class="hero"><div class="logo" aria-label="شعار FATEH SAT">FS</div><h1>FATEH SAT</h1><p class="lead">مرحبا بكم في متجر FATEH SAT — اشتراكات وخدمات رقمية ومشغلات، مع طلب سهل ومتابعة مباشرة عبر واتساب.</p><a class="btn" href="#bundles">اكتشف العروض</a></div>
+<div class="features"><div class="feature">⚡ <b>طلب سريع</b><br><small>اختار المنتج والمدة وراسلنا مباشرة.</small></div><div class="feature">📺 <b>خيارات متعددة</b><br><small>باقات ومشغلات وخدمات متنوعة.</small></div><div class="feature">📱 <b>متوافق مع الهاتف</b><br><small>تصفح سهل من جميع الأجهزة.</small></div><div class="feature">🤝 <b>متابعة مباشرة</b><br><small>تواصل معنا لتأكيد الطلب.</small></div></div>
+
+<section class="logo-section" id="logos">
+<h2>شعارات خدمات IPTV والمشغلات</h2>
+<p class="sub">تعرّف على الخدمات والمشغلات المتوفرة في متجر FATEH SAT.</p>
+<div class="logo-groups" aria-label="شعارات خدمات IPTV">
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20VIP2"><span class="wordmark vip">VIP2</span><span class="logo-caption">اشتراك VIP2</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20VIP"><span class="wordmark vip">VIP</span><span class="logo-caption">اشتراك VIP</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20FOREVER"><span class="wordmark forever">FOREVER</span><span class="logo-caption">Forever</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Neo4K"><span class="wordmark neo">Neo4K</span><span class="logo-caption">Neo4K</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Golden%20OTT"><span class="wordmark golden">GOLDEN OTT</span><span class="logo-caption">Golden OTT</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20MaxTVPro"><span class="wordmark max">MaxTVPro</span><span class="logo-caption">MaxTVPro</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Strong8K"><span class="wordmark strong">STRONG 8K</span><span class="logo-caption">Strong8K</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Dream4K"><span class="wordmark dream">Dream4K</span><span class="logo-caption">Dream4K</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20King365"><span class="wordmark king">KING365</span><span class="logo-caption">King365</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Jupiter"><span class="wordmark jupiter">JUPITER</span><span class="logo-caption">Jupiter</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Eglle4K"><span class="wordmark eagle">Eglle4K</span><span class="logo-caption">Eglle4K</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=%D8%A3%D8%B1%D9%8A%D8%AF%20Lynx"><span class="wordmark lynx">LYNX</span><span class="logo-caption">Lynx</span></a>
+</div>
+<hr class="logo-divider">
+<h2>مشغلات IPTV</h2>
+<p class="sub">اضغط على شعار المشغل لطلب معلوماته عبر واتساب.</p>
+<div class="logo-groups" aria-label="شعارات مشغلات IPTV">
+<a class="logo-tile" href="https://wa.me/213671112693?text=أريد%20IBO%20Player%20Pro"><span class="wordmark ibo">IBO PLAYER PRO</span><span class="logo-caption">IBO Player Pro</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=أريد%20Hot%20Player"><span class="wordmark hot">HOT PLAYER</span><span class="logo-caption">Hot Player</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=أريد%20CAP%20Player"><span class="wordmark cap">CAP PLAYER</span><span class="logo-caption">CAP Player</span></a>
+<a class="logo-tile" href="https://wa.me/213671112693?text=أريد%20Hilo%20Player"><span class="wordmark hilo">HILO PLAYER</span><span class="logo-caption">Hilo Player</span></a>
+</div>
+</section>
+
+<section id="bundles"><h2>الباقات والأسعار</h2><p class="sub">اختر الباقة المناسبة ثم اضغط اطلب الآن.</p><div id="bundleGrid" class="grid"></div></section>
+<section id="downloader"><h2>أكواد Downloader</h2><p class="sub">اطلب كود التطبيق الذي تبحث عنه عبر واتساب، ونرسل لك المعلومات المتوفرة.</p><a class="btn secondary" href="https://wa.me/213671112693?text=السلام%20عليكم،%20أريد%20كود%20تطبيق%20Downloader">طلب كود عبر واتساب</a></section>
+<section id="products"><h2>المنتجات والمشغلات</h2><p class="sub">ابحث عن الخدمة أو المشغل الذي تريده.</p><div class="tools"><input id="search" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج"></div><div id="productGrid" class="grid"></div></section>
+<section id="payment"><h2>طرق الدفع</h2><p class="sub">بعد إرسال الطلب، تواصل معنا لتأكيد التحويل قبل إتمام التفعيل.</p><div class="paygrid"><div class="payment"><h3>📱 Baridi Mob</h3><div class="number">00799999004257323222</div><button class="btn secondary" onclick="copyPay()">نسخ رقم بريدي موب</button><p><small>يرجى إرسال وصل الدفع عبر واتساب بعد التحويل.</small></p></div><div class="payment"><h3>💬 تأكيد الدفع</h3><p>راسلنا عبر واتساب لتأكيد الطلب والتحويل.</p><a class="btn" href="https://wa.me/213671112693">تواصل عبر واتساب</a></div></div></section>
+<section id="contact"><h2>تواصل معنا</h2><p class="sub">نحن هنا لمساعدتك في اختيار الخدمة المناسبة.</p><a class="btn" href="https://wa.me/213671112693">واتساب: 0671112693</a></section>
+</main><footer>© 2026 FATEH SAT — جميع الحقوق محفوظة</footer>
+<a class="float" href="https://wa.me/213671112693">واتساب</a>
+<script>
+const catalog = {"bundles": [["VIP2", "شهر — 1800 دج | 3 أشهر — 4000 دج | 12 شهر — 12000 دج"], ["N-SHARE V2 PREMIUM VIP D20-D40", "3 أشهر — 3500 دج"], ["VIP", "3 أشهر — 3400 دج | 6 أشهر — 5800 دج | 12 شهر — 10500 دج"], ["FUNCAM", "شهر — 500 دج | 3 أشهر — 900 دج | 12 شهر — 1800 دج"], ["FOREVER", "شهر — 700 دج | 3 أشهر — 1400 دج | 12 شهر — 3500 دج"], ["GSHARE", "شهر — 600 دج | 3 أشهر — 1000 دج | 12 شهر — 2700 دج"], ["N-SHARE V2 PRO", "12 شهر — 2300 دج"], ["IronCam", "12 شهر — 1600 دج"], ["Phoenix", "12 شهر — 1400 دج"], ["Vanilla", "12 شهر — 1400 دج"], ["StarCam Pro", "12 شهر — 1100 دج"], ["HI-SHARE PREMIUM", "12 شهر — 2500 دج"]], "products": [["TOD 4K PROMO", "3 أشهر — 8000 دج"], ["TOD FLHD PROMO", "سنة — 9000 دج"], ["NETFLY VIP", "3 أشهر — 2300 دج | 6 أشهر — 3500 دج | 12 شهر — 5500 دج"], ["NETFLY BASIC", "12 شهر — 2200 دج"], ["EAGLE", "شهر — 1200 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4200 دج | 24 ساعة — 100 دج"], ["DREAMTV", "24 ساعة — 100 دج | شهر — 700 دج | 3 أشهر — 1400 دج | 6 أشهر — 2200 دج | 12 شهر — 3500 دج | 24 شهر — 6800 دج"], ["NEO 4K", "شهر — 1200 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4200 دج | 24 ساعة — 100 دج"], ["KING 365", "3 أشهر — 4000 دج | 6 أشهر — 5000 دج | 12 شهر — 8000 دج"], ["INFINITY", "24 ساعة — 300 دج | 7 أيام — 1000 دج | شهر — 2700 دج | 3 أشهر — 4500 دج | 6 أشهر — 8000 دج | سنة — 12000 دج"], ["STRONG", "شهر — 1800 دج | 3 أشهر — 4000 دج | 6 أشهر — 5000 دج | 12 شهر — 8000 دج | 24 ساعة — 150 دج"], ["FUEGO", "شهر — 1000 دج | 3 أشهر — 2200 دج | 6 أشهر — 2800 دج | 12 شهر — 4000 دج"], ["MMTV", "3 أشهر — 900 دج | 6 أشهر — 1500 دج | 12 شهر — 2400 دج | 24 ساعة — 100 دج"], ["DREAM", "شهر — 3000 دج | 3 أشهر — 4000 دج | 6 أشهر — 5000 دج | 12 شهر — 7200 دج | 24 ساعة — 200 دج"], ["EAGLE 4K", "شهر — 3000 دج | 3 أشهر — 4000 دج | 6 أشهر — 5000 دج | 12 شهر — 7200 دج | 24 ساعة — 150 دج"], ["KDMAX", "شهر — 600 دج | 3 أشهر — 1600 دج | 6 أشهر — 2999 دج | 12 شهر — 4999 دج | 24 ساعة — 100 دج"], ["DLTA 4K", "شهر — 3000 دج | 3 أشهر — 4000 دج | 6 أشهر — 5000 دج | 12 شهر — 8000 دج"], ["RED FOX", "شهر — 1000 دج | 3 أشهر — 2500 دج | 6 أشهر — 4000 دج | 12 شهر — 7000 دج | 24 ساعة — 100 دج"], ["EDGE", "شهر — 1200 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4500 دج"], ["TEMU", "شهر — 1200 دج | 3 أشهر — 2500 دج | 6 أشهر — 3500 دج | 12 شهر — 5500 دج | 24 ساعة — 150 دج"], ["BLEU", "شهر — 1000 دج | 3 أشهر — 2000 دج | 6 أشهر — 2500 دج | 12 شهر — 3300 دج | 24 ساعة — 100 دج"], ["MEGA STAR", "3 أشهر — 700 دج | 6 أشهر — 1100 دج | 12 شهر — 1800 دج | 24 ساعة — 100 دج"], ["FORMULA", "شهر — 1000 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4000 دج | 24 ساعة — 100 دج"], ["SONIC", "12 شهر — 4000 دج | 24 ساعة — 100 دج"], ["DINO4K", "شهر — 1200 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4200 دج"], ["TREX", "3 أشهر — 4000 دج | 6 أشهر — 5000 دج | 12 شهر — 8000 دج"], ["OTT KILLER 4K", "سعر — 12000 دج"], ["NINJA 4K", "3 أشهر — 1600 دج | 6 أشهر — 2800 دج | 12 شهر — 4000 دج | 24 ساعة — 100 دج"], ["NEXON", "شهر — 1200 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4200 دج"], ["MAX OTT", "شهر — 1500 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4500 دج"], ["LION", "6 أشهر — 2800 دج | 12 شهر — 4200 دج"], ["ESP PRO", "6 أشهر — 3000 دج | 12 شهر — 5000 دج"], ["ORCA PRO MAX", "6 أشهر — 3000 دج | 12 شهر — 4800 دج"], ["TV ONE", "3 أشهر — 4000 دج | 6 أشهر — 5500 دج | 12 شهر — 9000 دج"], ["PROSAT", "3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4200 دج"], ["MEGA OTT", "6 أشهر — 2800 دج | 12 شهر — 4200 دج"], ["FOSTO", "3 أشهر — 1050 دج | 6 أشهر — 1500 دج | 12 شهر — 2400 دج | 24 ساعة — 100 دج"], ["SMART PLUS", "12 شهر — 4000 دج"], ["FAMILY 4K", "6 أشهر — 1300 دج | 12 شهر — 2200 دج"], ["MY HD", "شهر — 500 دج | 3 أشهر — 800 دج | 6 أشهر — 1200 دج | 12 شهر — 2000 دج"], ["IRON PRO", "3 أشهر — 1400 دج | 6 أشهر — 1800 دج | 12 شهر — 2800 دج | 24 ساعة — 100 دج"], ["ATLAS PRO", "3 أشهر — 1000 دج | 6 أشهر — 1700 دج | 12 شهر — 2500 دج | 24 ساعة — 100 دج"], ["GOGO", "12 شهر — 2500 دج"], ["LYNX", "شهر — 500 دج | 3 أشهر — 900 دج | 6 أشهر — 1300 دج | 12 شهر — 2200 دج"], ["MATADOR", "شهر — 600 دج | 3 أشهر — 1000 دج | 6 أشهر — 1500 دج | 12 شهر — 2500 دج"], ["SHOOTERS", "شهر — 500 دج | 3 أشهر — 900 دج | 6 أشهر — 1300 دج | 12 شهر — 2200 دج | 24 ساعة — 100 دج"], ["JUPITER", "شهر — 500 دج | 3 أشهر — 800 دج | 6 أشهر — 1300 دج | 12 شهر — 2000 دج | 24 ساعة — 100 دج"], ["DAR PLAYER", "شهر — 1200 دج | 3 أشهر — 2000 دج | 6 أشهر — 2800 دج | 12 شهر — 4500 دج"], ["DRAGON IPTV", "24 ساعة — 100 دج | شهر — 500 دج | 3 أشهر — 1200 دج | 6 أشهر — 2200 دج | 12 شهر — 3200 دج"], ["ALKASER 8K", "شهر — 500 دج | 3 أشهر — 1200 دج | 6 أشهر — 1800 دج | 12 شهر — 2400 دج | 15 شهر — 2700 دج | 24 ساعة — 100 دج"], ["Mibox IPTV", "3 أشهر — 750 دج | 6 أشهر — 1100 دج | 12 شهر — 1800 دج"], ["Mi Star", "24 ساعة — 100 دج | شهر — 500 دج | 3 أشهر — 800 دج | 6 أشهر — 1000 دج | 12 شهر — 1750 دج"], ["NeoTV", "12 شهر — 3000 دج"], ["HAHA IPTV", "24 ساعة — 100 دج | شهر — 550 دج | 3 أشهر — 850 دج | 6 أشهر — 1200 دج | 12 شهر — 1900 دج"], ["Aroma IPTV", "6 أشهر — 2300 دج | 12 شهر — 3000 دج"], ["Global TV Pro", "24 ساعة — 100 دج | شهر — 500 دج | 3 أشهر — 900 دج | 6 أشهر — 1350 دج | 12 شهر — 2200 دج"], ["DMTN", "شهر — 2200 دج | 3 أشهر — 5500 دج | 6 أشهر — 8700 دج | 12 شهر — 14000 دج | 24 شهر — 27500 دج | 12 ساعة — 200 دج"], ["IPPON", "شهر — 2400 دج | 3 أشهر — 5500 دج | 6 أشهر — 9000 دج | 12 شهر — 14000 دج | 48 ساعة — 700 دج"], ["PURE", "12 شهر — 16000 دج"], ["IPLAY", "12 شهر — 37000 دج"], ["GOLDEN OTT", "شهر — 1500 دج | 3 أشهر — 2700 دج | 6 أشهر — 4200 دج | 12 شهر — 6000 دج | 24 ساعة — 150 دج"], ["TIVIGLASS PLAYER", "مدى الحياة: شاشة واحدة — 4000 دج | 5 شاشات — 18000 دج"], ["IBO PLAYER", "سنة — 1000 دج | مدى الحياة — 1800 دج"], ["IBO PLAYER PRO", "سنة — 1200 دج | مدى الحياة — 2000 دج"], ["HOT PLAYER", "سنة — 1200 دج | مدى الحياة — 2000 دج"], ["IM PLAYER", "سنة — 2400 دج | مدى الحياة — 3000 دج"], ["TIVIMATE", "سنة — 2200 دج | مدى الحياة — 2600 دج"], ["BEIN SPORT PREMIUM", "3 أشهر — 9600 دج | 6 أشهر — 18000 دج | 12 شهر — 36900 دج"], ["NETFLIX PREMIUM", "3 أشهر — 9500 دج | 4 شاشات"], ["NETFLIX STANDARD", "4 أشهر — 9500 دج | شاشتان"], ["SHAHID VIP", "3 أشهر — 3000 دج | 12 شهر — 9000 دج"], ["BLUTV", "12 شهر — 2300 دج"], ["BEIN CONNECT", "6 أشهر — 15800 دج | 12 شهر — 26800 دج"], ["IDOOM ADSL & FIBRE", "Carte 550 — 550 دج | Carte 1100 — 1100 دج | Carte 2150 — 2150 دج | Carte 3200 — 3200 دج"], ["IDOOM 4G", "4G — 1100 دج"]]};
+function card(item,cat){return `<article class="card"><span class="tag">${cat}</span><h3>${item[0]}</h3><div class="price">${item[1]}</div><a class="btn" href="https://wa.me/213671112693?text=${encodeURIComponent('السلام عليكم، أريد طلب '+item[0]+' — '+item[1])}">اطلب الآن</a></article>`}
+function render(){document.getElementById('bundleGrid').innerHTML=catalog.bundles.map(x=>card(x,'باقة')).join('');
+const q=(document.getElementById('search').value||'').trim().toLowerCase();
+const found=catalog.products.filter(x=>(x[0]+' '+x[1]).toLowerCase().includes(q));
+document.getElementById('productGrid').innerHTML=found.length?found.map(x=>card(x,'منتج / مشغل')).join(''):'<div class="empty">لا توجد نتائج مطابقة.</div>'}
+document.getElementById('search').addEventListener('input',render);render();
+function copyPay(){navigator.clipboard?.writeText('00799999004257323222').then(()=>alert('تم نسخ رقم بريدي موب')).catch(()=>alert('رقم بريدي موب: 00799999004257323222'))}
+</script></body></html>
