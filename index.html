@@ -212,8 +212,303 @@ dot.style.animationDelay=-Math.random()*10+'s';
 layer.appendChild(dot);
 }
 })();
-</script></body></html>
+</script>
+<section id="downloader-section">
+  <h2>📥 Downloader Codes</h2>
+  <input
+    type="search"
+    id="appSearch"
+    placeholder="🔍 ابحث عن التطبيق..."
+    oninput="searchApps()"
+  >
+  <div id="apps-list"></div>
+</section>
+
 <style>
+#downloader-section {
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+#downloader-section h2 {
+  color: #e6b84a;
+  font-size: 25px;
+}
+#appSearch {
+  width: 90%;
+  padding: 13px;
+  border-radius: 12px;
+  border: 1px solid #e6b84a;
+  margin: 15px auto;
+}
+.app-card {
+  background: #172438;
+  border: 1px solid #b18a36;
+  border-radius: 14px;
+  padding: 15px;
+  margin: 12px auto;
+  max-width: 500px;
+}
+.app-card button {
+  background: #d5a63d;
+  border: 0;
+  padding: 9px 14px;
+  border-radius: 8px;
+  margin: 5px;
+}
+</style>
+</body></html>
+<style>
+<script>
+const downloaderApps = [
+["Downloader App","2612905"],
+["Neo4K Pro","1842729"],
+["Neo4K Pro VOD","3133039"],
+["Neo4K Power","9661783"],
+["Neo4K Plus","8117073"],
+["Neo4K Prime","3074350"],
+["Neo4K VIP","7098685"],
+["Neo4K TiviMate","7726205"],
+["Neo4K XC","1716075"],
+["Neo4K+","9493580"],
+["IRON TV MAX PRO 6.2","347824"],
+["IRON TV MAX PRO 6.3","7083172"],
+["IRON IBO","9572686"],
+["IRON PRIME","2612059"],
+["ATLAS PRO IBO","5208915"],
+["ATLAS PRO MAX 7","7924914"],
+["ATLASPRO Prime","8575249"],
+["ATLASPRO 9X","7923269"],
+["8K Player VIP","2057169"],
+["8K Player VIP VOD","6844860"],
+["TiviMate 8K Pro","3410676"],
+["Fast 8K Player","1315630"],
+["8K Player Plus","6124314"],
+["8K Player Prime","9149440"],
+["8K Player VIP+","1388878"]
+];
+["Strong_Snap old","3928090"],
+["JUPITER TV","2513200"],
+["LYNX TV V2","7550977"],
+["Lynx ibo","3044296"],
+["LYNX TV xtream","861374"],
+["FOSTO","9513158"],
+["FOSTO","238835"],
+["ORCA PRO Plus","6335485"],
+["PROSAT IPTV","4871381"],
+["PIXEL V2","1215535"],
+["PIXEL TV V IBO","3786899"],
+["atlasplus app-ottline","257641"],
+["atlasplus OTT","431196"],
+["app-ottline","257641"],
+["KING365 V4","2763945"],
+["KING365 V3","283367"],
+["KING365 V2","756917"],
+["Mega Star","304883"],
+["SHOOTERS OTT","5184485"],
+["SHOOTERS OTT PRO V912","8950516"],
+["SHOOTERS OTT PLAYER","6280228"],
+["SLY TV","161362"],
+["HAHA IPTV Multimedia IPTV PLUS","299581"],
+["HAHA Multimedia IPTV Pro","531908"],
+["HAHA MULTIMEDIA Pro 3.0.5","990242"],
+["HAHA MULTIMEDIA Pro 3.0.4","491748"],
+["CRYSTAL OTT V4","533967"],
+["CRYSTAL OTT-V3","616183"],
+["CRYSTAL-ACTIVECODE-V1-FIRESTICK","732437"],
+["CRYSTAL USER-PASS V1","357408"],
+["CRYSTAL ACTIVE CODE V1","357637"],
+["CRYSTAL USER-PASS V1 FIRESTICK","682039"],
+["MYHD-MAX","7107738"],
+["MYHD_IPTV","9897423"],
+["MyHD LION","2966462"],
+["MyHD VIP","2430492"],
+["Sup StarPro","7992931"],
+["SUP TV V3","1453065"],
+["Suptv Star 1.8","188527"],
+["Sup Star Pro","225382"],
+["Suptv Star Plus","366522"],
+["Suptv V2","191217"],
+["OTT PLATINUM ACTIVE CODE V3.5","3101155"],
+["OTT PLATINUM USER&PASS V3.5","7952708"],
+["OTT PLATINUM ACTIVE CODE V4","2495951"],
+["OTT PLATINUM USER&PASS V4","2410130"],
+["GOLDENOTT ACTIVE CODE V4","2410130"],
+["GOLDENOTT ACTIVE CODE V1","4831204"],
+["GOLDENOTT USER&PASS V1","9105073"],
+["GOLDEN SMART","2257663"],
+["IBOGOLD","3816474"],
+["TIVIGOLD BOX","2072828"],["MMTV V5.3","5511381"],
+["MIBOX IPTV","2821802"],
+["LUNA 4K","1456437"],
+["PLUME FLIX","479426"],
+["PLUME4K V2","382985"],
+["DAR_PLAYER","207194"],
+["DAR_PLAYER_OLD","552798"],
+["DAR Pro","7824144"],
+["DAR MATE","1275750"],
+["DAR GO","409601"],
+["DAR PLUS","101651"],
+["DAR SMART","970653"],
+["DAR SUPER","533598"],
+["DAR PRO MAX","861844"],
+["HOOK ULTRA","3760056"],
+["HOOK 8K","2505208"],
+["HOOK XC","5215814"],
+["HOOK VIP","9639217"],
+["HOOK","6472458"],
+["HOOK PREMIUM","7625399"],
+["HOOK PRO","5659501"],
+["HOOK 4K","3213383"],
+["Family-activecode-plus","630379"],
+["Family-PRO-user-v4","919624"],
+["Family-Ultra","822646"],
+["Family Gold","9577153"],
+["Family Diamond","8085964"],
+["KDmax Gold","6141639"],
+["KDmax Silver Android APK V3.5.1","749812"],
+["KDmax Pro Android APK V1.5","184821"],
+["NeoPro","8328412"],
+["NeoX2","8058017"],
+["max-ott - v12 Active code","401031"],
+["V12 Firestick (Active Code)","165470"],
+["V12 (username & password) Tivimate","3052757"],
+["V12 (username & password) V12","340694"],
+["Prince Ultra","1640383"],
+["prince V1","391984"],
+["Prince TV Pro V2","931952"],
+["Prince TV Pro (Version Smarters)","458744"],
+["Prince TV Pro (Version Snap)","369457"],
+["PRO8K","505803"],
+["TOP4K_V3.8_ibo","765528"],
+["PRO8K","842544"],
+["Gold Pro","2008798"],
+["MISTAR ACTIVE CODE","1757186"],
+["MISTAR USER PASS","5376802"],
+["LION Ott V2","4008945"],
+["LION Ott V3.0.2","609715"],
+["LION OTT","7868081"],
+["REV IPTV","239608"],
+["Max Active","940140"],
+["Max 4K","183324"],
+["Max XCIPTV","680115"],["Max Tv+","3603031"],
+["MAX TV VPN","4234467"],
+["AROX VOD","5046642"],
+["WINPLUS USER+PASS V1","2760986"],
+["Winplus User+Pass V4 Vuplayer","264681"],
+["WINPLUS ACTIVECODE V3","876222"],
+["Winplus User+Pass V4 Vuplaye","914841"],
+["WIN PLAYER(3.0.1)","705191"],
+["WIN PLAYER(3.0.3)","8014091"],
+["WIN PLAYER(3.0.5)","6034114"],
+["WIN PLUS PRO 4K","2698004"],
+["FUEGO V_ibo3.8","3945915"],
+["FUEGO","8576881"],
+["fuego Stalker Mag V31","6403903"],
+["esiptv pro","6329626"],
+["ESIPTV pro+","14362"],
+["ESIPTV PRO PLUS VERSION 1.9.2","809738"],
+["Formula Pro active code","4664382"],
+["Formula Pro TiviMate","1891583"],
+["Dream 4k -IBO-V3.8","6540957"],
+["Dream4k Platinium Active V3","775916"],
+["Dream_4k_V1.0.49","8881735"],
+["TREX VIP APP","9216452"],
+["Trex V_ibo_player","2599771"],
+["T-REX PRO APP","2892546"],
+["AVATAR PRO Version3.2","942595"],
+["SONIC TV","6773301"],["DOOM","4910380"],
+["VIPER","3255931"],
+["Viper Player","7449767"],
+["VIPER_PLAYER_V4.0.","5385167"],
+["EAGLE V 1.0.45 PRO","4913550"],
+["Eagle IBO Player V3.8","1117725"],
+["Tivimate Eagle","3923240"],
+["EAGLE IPTV (3.0)","9162700"],
+["EagleTv Stalke V30","3598508"],
+["Eagle iptv Active Code Stalker V1.1","1146085"],
+["EAGLE 4K V1.2.0","1980582"],
+["EAGLE_4K Ott activecode V1.3.0","2164064"],
+["EAGLE 4k Smarters V3.0.1","2648006"],
+["REVENGE TV IPTV","144358"],
+["ETV PRO","6688300"],
+["ETV","4081764"],
+["GMTV","9227842"],
+["GLOBAL TV","2947836"],
+["VODIX4K","5584402"],
+["VODIX4K Play","7124466"],
+["VODIX4K OTT","6058815"],
+["ATLAS vip V1.0.5","470177"],
+["TEMU V6","4954168"],
+["TEMU PRO","4620260"],
+["TEMU XC","4178802"],
+["MY BOX TV","3302998"],
+["MYBOX TV","5873380"],["INFINITY IBO","3430457"],
+["INFINITY TiviMate","7308696"],
+["SMART GO TV","8371819"],
+["DOLPHIN 4K PRO","1847244"],
+["DOLPHIN 4k","5714374"],
+["DOLPHIN 4K VIP","3857211"],
+["AL KASER 8K","2204125"],
+["Ninja Old","8450099"],
+["Ninja VIP","5337464"],
+["Ninja 8K","4826387"],
+["NETFLY for TV","2524900"],
+["Viu Pro 4K","1448865"],
+["viu pro 4k","6971001"],
+["Viu 4k Plus","2825158"],
+["Drak 4k","8597873"],
+["Drak 4k","6797291"],
+["TEMPO 4K","4520988"],
+["1001 showflix","5187607"],
+["Dino IBO","6701653"],
+["Dino Pro","3496407"],
+["Dino Vip","9239849"],
+["ONIX TV","7467603"],
+["4K ULTRA PRO","7941391"],
+["IBO PLAYER","1171959"],
+["IBO Player Pro","923441"],
+["IBO Pro Player","6402995"],
+["BOB Player","815778"],["IBOSS IPTV","967528"],
+["iboxx","967528"],
+["HOT PLAYER V2.2","395800"],
+["IBO PLAYER PRO","481220"],
+["CAP PLAYER","628699"],
+["VU Player","7643695"],
+["CR Player","2995877"],
+["RIVOLUT PLAYER","1698786"]
+];
+function renderApps(list) {
+  const area = document.getElementById("apps-list");
+  area.innerHTML = list.map(app => `
+    <div class="app-card">
+      <h3>${app[0]}</h3>
+      <p>Downloader Code: <strong>${app[1]}</strong></p>
+      <button onclick="copyAppCode('${app[1]}')">
+        📋 نسخ الكود
+      </button>
+    </div>
+  `).join("");
+}
+
+function searchApps() {
+  const q = document.getElementById("appSearch").value.toLowerCase();
+  renderApps(downloaderApps.filter(app =>
+    app[0].toLowerCase().includes(q) || app[1].includes(q)
+  ));
+}
+
+function copyAppCode(code) {
+  navigator.clipboard.writeText(code).then(() => {
+    alert("تم نسخ الكود: " + code);
+  }).catch(() => {
+    alert("الكود هو: " + code);
+  });
+}
+
+renderApps(downloaderApps);
+</script>
+
 #snow-effect{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:99999}
 .snow-dot{position:absolute;top:-10px;background:white;border-radius:50%;opacity:.8;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(110vh) translateX(40px)}}
