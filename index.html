@@ -230,22 +230,64 @@ layer.appendChild(dot);
   border: 1px solid #e6b84a;
   margin: 15px auto;
 }
-.app-card {
-  background: #172438;
-  border: 1px solid #b18a36;
-  border-radius: 14px;
-  padding: 15px;
-  margin: 12px auto;
-  max-width: 500px;
+
+<style>
+#downloader-section {
+  padding: 20px;
+  color: white;
+  text-align: center;
 }
+
+#downloader-section h2 {
+  color: #b88cff;
+  font-size: 25px;
+}
+
+#appSearch {
+  width: 90%;
+  padding: 13px;
+  border-radius: 12px;
+  border: 1px solid #b88cff;
+  margin: 15px auto;
+}
+
+#apps-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  text-align: center;
+}
+
+.app-card {
+  background: #171323;
+  border: 1px solid #b88cff;
+  border-radius: 14px;
+  padding: 12px 6px;
+  margin: 0;
+  min-width: 0;
+}
+
+.app-card h3 {
+  color: #e6caff;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.app-card p {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
 .app-card button {
-  background: #d5a63d;
+  background: #b88cff;
+  color: #171323;
   border: 0;
-  padding: 9px 14px;
+  padding: 9px 10px;
   border-radius: 8px;
   margin: 5px;
 }
 </style>
+
 
 
 <script>
@@ -467,18 +509,8 @@ const downloaderApps = [
 ["CR Player","2995877"],
 ["RIVOLUT PLAYER","1698786"]
 ];
-function renderApps(list) {
-  const area = document.getElementById("apps-list");
-  area.innerHTML = list.map(app => `
-    <div class="app-card">
-      <h3>${app[0]}</h3>
-      <p>Downloader Code: <strong>${app[1]}</strong></p>
-      <button onclick="copyAppCode('${app[1]}')">
-        📋 نسخ الكود
-      </button>
-    </div>
-  `).join("");
-}
+
+
 
 function searchApps() {
   const q = document.getElementById("appSearch").value.toLowerCase();
@@ -496,6 +528,11 @@ function copyAppCode(code) {
 }
 
 renderApps(downloaderApps);
+document.querySelectorAll(".app-card h3").forEach(title => {
+  title.style.color = "#e6caff";
+  title.style.textShadow = "0 0 8px #b88cff";
+});
+
 </script>
 
 #snow-effect{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:99999}
